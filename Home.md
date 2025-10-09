@@ -8,7 +8,7 @@ This wiki is to collect:
 * important notes to help contributors understand the game's code, goals, and contribution guidelines.
 
 Please do
-* look around,
+* look around and contribute,
 * checkout the [project hub](https://GitHub.com/users/YodasWs/projects/3/), 
 * look through our [open issues](https://github.com/YodasWs/Empires-4x/issues), and
 * join our [discussion boards](https://github.com/YodasWs/Empires-4x/discussions).
