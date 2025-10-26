@@ -1,6 +1,11 @@
 # What is a Faction?
 
-A Faction is an estate owner or tribe, or a collection of resource-collecting estates across the province. The Player will take on the role of one of the Factions and work to expand their influence and ownership across the province of Britannia, Roman Britain.
+A Faction is a playing unit, a decision maker separate from other Factions. A Faction may represent:
+* The Roman military authority,
+* A local tribe, or
+* One of the many estates across the province.
+
+The Player takes on the role of a collective Faction of resource-collecting estates and must work to expand their influence and ownership across the province of Britannia, Roman Britain.
 
 # Faction Names
 
